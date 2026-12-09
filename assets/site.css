@@ -80,3 +80,10 @@ footer .fine { max-width: 70ch; font-size: .85rem; }
 
 .hero h1 .the { display: block; font-size: .32em; letter-spacing: .5em; color: var(--brass); margin-bottom: .1em; }
 .hero h1 { font-size: clamp(2.6rem, 8vw, 5.2rem); }
+
+.btn.discord { display: inline-flex; align-items: center; gap: .55rem; background: linear-gradient(180deg, #1f3c8f, #132a66); border-color: var(--gold); color: #fff4d6; }
+.btn .dc { width: 1.25em; height: 1.25em; }
+.discord-card { padding: 2.2rem 2rem; text-align: center; justify-items: center; }
+.discord-card h2 { color: #2b2017; }
+.discord-card p:not(.eyebrow) { margin: 0; color: var(--ink-faded); max-width: 55ch; }
+.discord-card .btn.discord { color: #fff4d6; font-size: 1.1rem; padding: .75rem 1.6rem; }
