@@ -191,8 +191,6 @@
  <path d="M326 88 L312 46 L348 70 L372 30 L400 64 L428 30 L452 70 L488 46 L474 88Z" fill="#fff6d0" opacity=".18"/>
  <rect x="310" y="88" width="180" height="22" rx="6" fill="url(#gold)" stroke="#6e4a0e" stroke-width="2.5"/>
  <g><circle cx="350" cy="99" r="6" fill="url(#ruby)"/><circle cx="450" cy="99" r="6" fill="url(#ruby)"/><circle cx="400" cy="99" r="7.5" fill="url(#amethyst)"/><circle cx="375" cy="99" r="3" fill="url(#bead)"/><circle cx="425" cy="99" r="3" fill="url(#bead)"/><circle cx="325" cy="99" r="3" fill="url(#bead)"/><circle cx="475" cy="99" r="3" fill="url(#bead)"/></g>
- <path d="M318 82 q10 -12 20 0 q10 12 20 0 M442 82 q10 -12 20 0 q10 12 20 0" fill="none" stroke="#8a5c14" stroke-width="1.6" stroke-linecap="round"/>
- <path d="M384 74 q16 -18 32 0" fill="none" stroke="#8a5c14" stroke-width="1.6"/>
  <g fill="url(#bead)"><circle cx="298" cy="28" r="7"/><circle cx="372" cy="10" r="7"/><circle cx="428" cy="10" r="7"/><circle cx="502" cy="28" r="7"/><circle cx="400" cy="48" r="6"/></g>
  <path d="M400 -14 v22 M389 -3 h22" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
 </g>
