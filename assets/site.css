@@ -1,7 +1,7 @@
 /* The Royal Academy site. Candlelit dark with parchment surfaces. */
 :root {
-  --ink: #0c1019; --velvet: #151a27; --brass: #b08d57; --gold: #e3c27a; --parchment: #efe4cc; --dust: #a89d86;
-  --oxblood: #5a1a22; --ink-text: #2b2017; --ink-faded: #6b5a44; --line: rgba(176,141,87,.35);
+  --ink: #120710; --velvet: #230b19; --brass: #b08d57; --gold: #e3c27a; --parchment: #efe4cc; --dust: #a89d86;
+  --oxblood: #6e1238; --ink-text: #2b2017; --ink-faded: #6b5a44; --line: rgba(176,141,87,.35);
   --f-display: "IM Fell English SC", Georgia, serif; --f-italic: "IM Fell English", Georgia, serif; --f-body: "EB Garamond", Garamond, Georgia, serif;
   color-scheme: dark;
 }
@@ -17,8 +17,8 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 400; margin: 0; text-wr
 .hero { min-height: 92vh; display: grid; place-content: center; justify-items: center; text-align: center; gap: .8rem; padding: 4rem 20px;
   background:
     radial-gradient(50% 40% at 50% 38%, rgba(227,194,122,.16), transparent 70%),
-    radial-gradient(60% 50% at 15% 90%, rgba(90,26,34,.35), transparent 70%),
-    linear-gradient(180deg, #121828, var(--ink)); }
+    radial-gradient(60% 50% at 15% 90%, rgba(122,22,64,.38), transparent 70%),
+    linear-gradient(180deg, #2a0c1e, var(--ink)); }
 .crest { width: clamp(140px, 22vw, 210px); height: auto; filter: drop-shadow(0 0 40px rgba(227,194,122,.25)); }
 .hero h1 { font-size: clamp(3rem, 10vw, 6rem); line-height: 1; text-shadow: 0 0 50px rgba(227,194,122,.25); }
 .hero h1 span { color: var(--gold); }
@@ -27,14 +27,14 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 400; margin: 0; text-wr
 .motto small { display: block; font-family: var(--f-body); font-style: normal; color: var(--dust); font-size: 1rem; }
 .cta { display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; justify-content: center; margin-top: 1.2rem; }
 .btn { display: inline-block; font-family: var(--f-display); letter-spacing: .1em; text-decoration: none; color: var(--parchment); border: 1px solid var(--brass); padding: .65rem 1.4rem; border-radius: 2px; background: transparent; cursor: pointer; font-size: 1rem; }
-.btn.primary { background: linear-gradient(180deg, #6e2230, var(--oxblood)); border-color: #8a2a38; }
+.btn.primary { background: linear-gradient(180deg, #8a1a48, var(--oxblood)); border-color: #a02a58; }
 .btn:hover, .btn:focus-visible { border-color: var(--gold); outline: none; box-shadow: 0 0 0 3px rgba(227,194,122,.25); }
 .btn.small { padding: .3rem .8rem; font-size: .85rem; color: var(--ink-text); border-color: rgba(80,55,25,.6); }
 .status { color: var(--dust); display: inline-flex; align-items: center; gap: .5rem; }
 .status i { width: 10px; height: 10px; border-radius: 50%; background: #8fb07a; box-shadow: 0 0 10px #8fb07a; }
 
 .band { padding-block: 5rem; }
-.band.dark { background: linear-gradient(180deg, var(--ink), #121828 50%, var(--ink)); }
+.band.dark { background: linear-gradient(180deg, var(--ink), #2a0c1e 50%, var(--ink)); }
 .band h2 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); color: var(--gold); }
 .lede { max-width: 65ch; color: #e6dcc6; margin: 0 0 1.5rem; }
 
