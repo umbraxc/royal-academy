@@ -58,12 +58,12 @@
         <article class="card paper">
           <span class="tag live">Live</span>
           <h3>Find your Patronus</h3>
-          <p>Mr. Starling on the Astronomy Tower helps you find your silver guardian. Cast Expecto Patronum with its own key, and share it in the Patronus Gallery on Discord.</p>
+          <p>Mr. Starling on the Astronomy Tower helps you find your silver guardian. Cast Expecto Patronum from your spell sets, and share it in the Patronus Gallery on Discord.</p>
         </article>
         <article class="card paper">
           <span class="tag live">Live</span>
           <h3>A story that ties it together</h3>
-          <p>Thirty-nine quests across seven years follow the Founders' Candle, the falling stars and the secrets of the castle's ghosts, and teach your spells along the way.</p>
+          <p>Sixty-six quests across seven years follow the Founders' Candle, the falling stars, the castle's ghosts and Isolde Marrow's old map to the very edge of the Highlands, and teach your spells along the way. Your journey, chapter by chapter, is in the Royal Academy menu (Esc).</p>
         </article>
         <article class="card paper">
           <span class="tag live">Live</span>
@@ -95,7 +95,56 @@
           <h3>The iOwl, work and trade</h3>
           <p>Your own iOwl, hidden in a hollow cut into your Ledger: Owl Messages with profile pictures, calls across the castle, the Academy Tweet, a camera, Gringotts, parcels and the duelling ladder, with wallpapers and cases to make it yours. In your Fourth Year you learn to carry it at your side. Shops in Hogsmeade, bartenders who buy what you find, and a satchel for everything you carry.</p>
         </article>
+        <article class="card paper">
+          <span class="tag live">New in 1.1</span>
+          <h3>The Founders' Candle</h3>
+          <p>One flame for the whole school, on your pocket watch and on Discord. Every lesson, quest and happening feeds it; when it blazes, lessons teach more. Each week the house that kept it alight are the Keepers of the Flame.</p>
+        </article>
+        <article class="card paper">
+          <span class="tag live">New in 1.1</span>
+          <h3>Companions</h3>
+          <p>A Puffskein, a Kneazle, a Jobberknoll, a Mooncalf or a Niffler from Fennick's Menagerie in Hogsmeade. It follows you, answers to its name and wants feeding and fussing. A happy Niffler finds coins.</p>
+        </article>
+        <article class="card paper">
+          <span class="tag live">New in 1.1</span>
+          <h3>Games, books and the Hall of Graduates</h3>
+          <p>Wizard's Chess, Exploding Snap and Gobstones at the tables, against a friend or the enchanted set. A Library of books written by students. And a Hall where every graduate is remembered.</p>
+        </article>
+        <article class="card paper">
+          <span class="tag live">New in 1.1</span>
+          <h3>The monthly Tournament</h3>
+          <p>The first week of every month the Goblet wakes. One champion per house faces the Golden Eggs, the Riddles and the Maze, and the winner's house takes a hundred points.</p>
+        </article>
+        <article class="card paper">
+          <span class="tag live">New in 1.1</span>
+          <h3>The Animagus path</h3>
+          <p>From the Sixth Year, on the real moon: a Mandrake leaf kept a full cycle, dew at dawn, a chrysalis, and a full-moon night at the Astronomy Tower's moon dial. Then the change comes when you call it.</p>
+        </article>
+        <article class="card paper">
+          <span class="tag live">New in 1.1</span>
+          <h3>After curfew</h3>
+          <p>Hall passes signed by the Caretaker, forged ones that may not survive a prefect's look, and apps the Hooded Stranger sells for your iOwl. Get caught and your iOwl spends a night in the Caretaker's drawer.</p>
+        </article>
+        <article class="card paper">
+          <span class="tag live">New in 1.1</span>
+          <h3>Mentors and careers</h3>
+          <p>Fourth Years take a First Year under their wing. Graduates find the Career Board: posts that pay for time on duty and rise from Apprentice to Head. Healers are called wherever a student falls.</p>
+        </article>
+        <article class="card paper">
+          <span class="tag live">New in 1.1</span>
+          <h3>A character of your own</h3>
+          <p>Our own character screens: arched portraits, a rendered picture of every face, hairstyle and shade, a wardrobe of starting clothes, and your background: Muggle-born, half-blood or pure-blood.</p>
+        </article>
       </div>
+    </div>
+  </section>
+
+  <section class="band" id="hall">
+    <div class="wrap">
+      <p class="eyebrow">The Hall of Graduates</p>
+      <h2>Those who stayed the course</h2>
+      <p class="lede">Every student who graduates from the Royal Academy (level 29) is remembered here and in the castle's own Hall, beside the Tournament's champions and the houses that kept the Founders' Candle alight.</p>
+      <div class="yb" id="yearbook"><p class="yb-empty">The first names on this wall will be remembered longest. Will one of them be yours?</p></div>
     </div>
   </section>
 
@@ -160,6 +209,17 @@ document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("clic
   catch { const r = document.createRange(); r.selectNodeContents(document.getElementById(b.dataset.copy)); getSelection().removeAllRanges(); getSelection().addRange(r); b.textContent = "Selected"; }
   setTimeout(() => (b.textContent = "Copy"), 1800);
 }));
+</script>
+<script>
+// The yearbook: written by the game (data/gw-academy-yearbook.json), published here by scripts/publish-yearbook.sh.
+fetch("assets/yearbook.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).then((d) => {
+  if (!d) return; const H = { gryffindor: "Gryffindor", ravenclaw: "Ravenclaw", hufflepuff: "Hufflepuff", slytherin: "Slytherin" };
+  const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const g = (d.graduates || []).map((x) => `<li class="h-${esc(x.house || "none")}"><b>${esc(x.name)}</b><span>${esc(H[x.house] || "")}</span></li>`).join("");
+  const c = (d.champions || []).map((x) => `<li class="h-${esc(x.house)}"><b>${esc(x.winner)}</b><span>Tournament, ${esc(x.month)}</span></li>`).join("");
+  const k = d.keepers ? `<li class="h-${esc(d.keepers.house)}"><b>${esc(H[d.keepers.house] || d.keepers.house)}</b><span>Keepers of the Flame</span></li>` : "";
+  if (g || c || k) document.getElementById("yearbook").innerHTML = `<ul class="yb-list">${g}${c}${k}</ul>`;
+}).catch(() => {});
 </script>
 </body>
 </html>

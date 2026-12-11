@@ -87,3 +87,10 @@ footer .fine { max-width: 70ch; font-size: .85rem; }
 .discord-card h2 { color: #2b2017; }
 .discord-card p:not(.eyebrow) { margin: 0; color: var(--ink-faded); max-width: 55ch; }
 .discord-card .btn.discord { color: #fff4d6; font-size: 1.1rem; padding: .75rem 1.6rem; }
+
+/* The Hall of Graduates (yearbook) */
+.yb-list { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .7rem; }
+.yb-list li { display: grid; gap: .1rem; padding: .7rem .9rem; border-radius: .3rem; border-left: .3rem solid #8a7a62; background: rgba(110,18,56,.06); }
+.yb-list li b { font-family: "IM Fell English SC", Georgia, serif; font-weight: 400; font-size: 1.1rem; } .yb-list li span { font-size: .85rem; opacity: .75; }
+.yb-list .h-gryffindor { border-color: #ae0001; } .yb-list .h-ravenclaw { border-color: #3c5ba8; } .yb-list .h-hufflepuff { border-color: #ecb939; } .yb-list .h-slytherin { border-color: #2a7b4f; }
+.yb-empty { font-style: italic; opacity: .75; margin-top: 1rem; }
