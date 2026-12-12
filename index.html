@@ -14,8 +14,11 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=IM+Fell+English:ital@1&family=EB+Garamond:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body id="top">
+<nav class="topnav" aria-label="Sections"><a class="tn-home" href="#top"><img src="assets/royal-academy-shield-rich-512.png" alt="" width="28" height="28"><span>The Royal Academy</span></a>
+  <div class="tn-links"><a href="#new">New in 1.1</a><a href="#life">Life</a><a href="#gallery">Gallery</a><a href="#houses">Houses</a><a href="#join">Join</a><a class="tn-discord" href="https://discord.gg/32AjAcxUTE" rel="noopener">Discord</a></div></nav>
 <header class="hero">
+  <canvas class="hero-motes" aria-hidden="true"></canvas>
   <img class="crest" src="assets/royal-academy-shield-rich-512.png" alt="The Royal Academy shield: a crowned wine-red and gold shield with a candle over an open book, crossed wands and a laurel wreath" width="220" height="220">
   <p class="eyebrow">A Hogwarts Legacy roleplay server</p>
   <h1><small class="the">The</small>Royal <span>Academy</span></h1>
@@ -29,6 +32,48 @@
 </header>
 
 <main>
+  <section class="band dark" id="new">
+    <div class="wrap">
+      <p class="eyebrow">Version 1.1 · The doors are open</p>
+      <h2>New in 1.1</h2>
+      <p class="lede">Every screen at the Academy is our own: drawn, animated and written for this castle. Here is what arrived with the doors opening.</p>
+      <div class="feats">
+        <article class="feat">
+          <button class="shot" type="button" data-full="assets/updates/v1-1u-welcome.jpg" aria-label="View larger: A welcome worthy of the Academy"><img src="assets/updates/v1-1u-welcome.jpg" alt="A welcome worthy of the Academy: our own interface" loading="lazy" width="1800" height="1013"></button>
+          <div class="feat-text"><span class="tag live">New in 1.1</span><h3>A welcome worthy of the Academy</h3><p>Choose your student beneath the house banners and floating candles, then choose where your day begins from a crest for every place. New students are made in a Great Hall of their own, at golden hour, and step into the world wearing exactly what they chose.</p></div>
+        </article>
+        <article class="feat flip">
+          <button class="shot" type="button" data-full="assets/updates/v1-1u-esc.jpg" aria-label="View larger: The Royal Academy menu"><img src="assets/updates/v1-1u-esc.jpg" alt="The Royal Academy menu: our own interface" loading="lazy" width="1800" height="1013"></button>
+          <div class="feat-text"><span class="tag live">New in 1.1</span><h3>The Royal Academy menu</h3><p>Press Esc for your Journal: your year, your next class, the Founders' Candle and your quests on parchment. Your journey shows every chapter, and every locked quest says what opens it. Settings, the Staff room and Administration sit right beside them.</p></div>
+        </article>
+        <article class="feat">
+          <button class="shot" type="button" data-full="assets/updates/v1-1r-emblems.jpg" aria-label="View larger: The emblems of the school"><img src="assets/updates/v1-1r-emblems.jpg" alt="The emblems of the school: our own interface" loading="lazy" width="1800" height="1013"></button>
+          <div class="feat-text"><span class="tag live">New in 1.1</span><h3>The emblems of the school</h3><p>Everyone who holds a post wears a small golden emblem above their head: prefects, professors, healers, the Caretaker and the Headmaster's office. Prefer full immersion? One box in Settings hides them.</p></div>
+        </article>
+        <article class="feat flip">
+          <button class="shot" type="button" data-full="assets/updates/v1-1u-sorting.jpg" aria-label="View larger: The Sorting Hat"><img src="assets/updates/v1-1u-sorting.jpg" alt="The Sorting Hat: our own interface" loading="lazy" width="1800" height="1013"></button>
+          <div class="feat-text"><span class="tag live">New in 1.1</span><h3>The Sorting Hat</h3><p>Ten questions on parchment, the Hat murmuring as it reads you, and a verdict under your house's own banner. The whole school hears where you belong.</p></div>
+        </article>
+        <article class="feat">
+          <button class="shot" type="button" data-full="assets/updates/v1-1u-iowl.jpg" aria-label="View larger: Your iOwl"><img src="assets/updates/v1-1u-iowl.jpg" alt="Your iOwl: our own interface" loading="lazy" width="1800" height="1013"></button>
+          <div class="feat-text"><span class="tag live">New in 1.1</span><h3>Your iOwl</h3><p>Owl Messages, calls, the Academy Tweet, Gringotts, parcels, duelling, your companion, and a hidden folder for apps the Hooded Stranger sells. Fourth Years carry it at their side.</p></div>
+        </article>
+        <article class="feat flip">
+          <button class="shot" type="button" data-full="assets/updates/v1-1r-castle11.jpg" aria-label="View larger: Life in the castle"><img src="assets/updates/v1-1r-castle11.jpg" alt="Life in the castle: our own interface" loading="lazy" width="1800" height="1013"></button>
+          <div class="feat-text"><span class="tag live">New in 1.1</span><h3>Life in the castle</h3><p>Wizard's Chess, Exploding Snap and Gobstones at real tables, a Library of books written by students, detention with the Caretaker, and the Hall of Graduates.</p></div>
+        </article>
+        <article class="feat">
+          <button class="shot" type="button" data-full="assets/updates/v1-1-dialogs.jpg" aria-label="View larger: Conversations, redrawn"><img src="assets/updates/v1-1-dialogs.jpg" alt="Conversations, redrawn: our own interface" loading="lazy" width="1800" height="1013"></button>
+          <div class="feat-text"><span class="tag live">New in 1.1</span><h3>Conversations, redrawn</h3><p>Every person in the castle speaks on parchment, with a ribbon, a wax seal and a line of fire that brings the page in and takes it away.</p></div>
+        </article>
+        <article class="feat flip">
+          <button class="shot" type="button" data-full="assets/updates/v1-1r-staffroom.jpg" aria-label="View larger: The Staff room"><img src="assets/updates/v1-1r-staffroom.jpg" alt="The Staff room: our own interface" loading="lazy" width="1800" height="1013"></button>
+          <div class="feat-text"><span class="tag live">New in 1.1</span><h3>The Staff room</h3><p>Prefects, professors and healers each see exactly what their post allows: house points within limits, detentions, inspections. Everything they do is written in the record.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section class="band" id="life">
     <div class="wrap">
       <p class="eyebrow">Life at the castle</p>
@@ -88,7 +133,7 @@
         <article class="card paper">
           <span class="tag live">Live</span>
           <h3>Prefects, professors and detention</h3>
-          <p>Staff posts with real duties: house points given and taken, detentions served writing lines, and a curfew patrol after the bell.</p>
+          <p>Staff posts with real duties and a golden emblem above the head: house points given and taken within limits, detentions served writing lines, and a curfew patrol after the bell.</p>
         </article>
         <article class="card paper">
           <span class="tag live">Live</span>
@@ -133,9 +178,17 @@
         <article class="card paper">
           <span class="tag live">New in 1.1</span>
           <h3>A character of your own</h3>
-          <p>Our own character screens: arched portraits, a rendered picture of every face, hairstyle and shade, a wardrobe of starting clothes, and your background: Muggle-born, half-blood or pure-blood.</p>
+          <p>Our own character screens: arched portraits, a rendered picture of every face, hairstyle and shade, a wardrobe of starting clothes, and your background: Muggle-born, half-blood or pure-blood. Each new student is made in a Great Hall of their own, at golden hour.</p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="band" id="gallery">
+    <div class="wrap">
+      <p class="eyebrow">Inside the Academy</p>
+      <h2>A look around</h2>
+      <div class="gallery"><button class="shot" type="button" data-full="assets/updates/v1-1u-welcome.jpg"><img src="assets/updates/v1-1u-welcome.jpg" alt="" loading="lazy"></button><button class="shot" type="button" data-full="assets/updates/v1-1u-esc.jpg"><img src="assets/updates/v1-1u-esc.jpg" alt="" loading="lazy"></button><button class="shot" type="button" data-full="assets/updates/v1-1r-emblems.jpg"><img src="assets/updates/v1-1r-emblems.jpg" alt="" loading="lazy"></button><button class="shot" type="button" data-full="assets/updates/v1-1u-sorting.jpg"><img src="assets/updates/v1-1u-sorting.jpg" alt="" loading="lazy"></button><button class="shot" type="button" data-full="assets/updates/v1-1u-iowl.jpg"><img src="assets/updates/v1-1u-iowl.jpg" alt="" loading="lazy"></button><button class="shot" type="button" data-full="assets/updates/v1-1r-castle11.jpg"><img src="assets/updates/v1-1r-castle11.jpg" alt="" loading="lazy"></button><button class="shot" type="button" data-full="assets/updates/v1-1-dialogs.jpg"><img src="assets/updates/v1-1-dialogs.jpg" alt="" loading="lazy"></button><button class="shot" type="button" data-full="assets/updates/v1-1r-staffroom.jpg"><img src="assets/updates/v1-1r-staffroom.jpg" alt="" loading="lazy"></button><button class="shot" type="button" data-full="assets/updates/v1-1-sleight.jpg"><img src="assets/updates/v1-1-sleight.jpg" alt="" loading="lazy"></button></div>
     </div>
   </section>
 
@@ -194,6 +247,7 @@
     </div>
   </section>
 </main>
+<dialog class="lightbox" id="lightbox"><img id="lb-img" alt=""><button type="button" class="lb-x" aria-label="Close">×</button></dialog>
 
 <footer>
   <img src="assets/royal-academy-shield-rich-512.png" alt="" width="64" height="64">
@@ -220,6 +274,26 @@ fetch("assets/yearbook.json", { cache: "no-store" }).then((r) => (r.ok ? r.json(
   const k = d.keepers ? `<li class="h-${esc(d.keepers.house)}"><b>${esc(H[d.keepers.house] || d.keepers.house)}</b><span>Keepers of the Flame</span></li>` : "";
   if (g || c || k) document.getElementById("yearbook").innerHTML = `<ul class="yb-list">${g}${c}${k}</ul>`;
 }).catch(() => {});
+</script>
+<script>
+// Pictures open full size
+const lb = document.getElementById("lightbox"), lbImg = document.getElementById("lb-img");
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-full]"); if (b) { lbImg.src = b.dataset.full; lbImg.alt = b.querySelector("img")?.alt || ""; try { lb.showModal(); } catch { lb.setAttribute("open", ""); } } });
+lb.addEventListener("click", (e) => { if (e.target === lb || e.target.closest(".lb-x")) lb.close(); });
+// Gold motes drifting up through the hero, like the castle's own menus
+(() => {
+  const c = document.querySelector(".hero-motes"); if (!c || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const g = c.getContext("2d"); let W = 0, H = 0, P = [];
+  const size = () => { W = c.width = c.clientWidth; H = c.height = c.clientHeight; };
+  const spawn = (fresh) => ({ x: Math.random() * W, y: fresh ? H + 10 : Math.random() * H, r: .6 + Math.random() * 1.8, vy: -(.15 + Math.random() * .4), vx: (Math.random() - .5) * .15, a: .25 + Math.random() * .5, t: Math.random() * 6 });
+  size(); addEventListener("resize", size); P = Array.from({ length: 70 }, () => spawn(false));
+  const frame = () => { g.clearRect(0, 0, W, H); g.globalCompositeOperation = "lighter";
+    for (const p of P) { p.x += p.vx + Math.sin(p.t) * .1; p.y += p.vy; p.t += .02; if (p.y < -10) Object.assign(p, spawn(true));
+      const a = p.a * (.6 + .4 * Math.sin(p.t * 1.7)), gr = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 4); gr.addColorStop(0, `rgba(255,232,170,${a})`); gr.addColorStop(1, "rgba(227,194,122,0)");
+      g.fillStyle = gr; g.beginPath(); g.arc(p.x, p.y, p.r * 4, 0, 6.3); g.fill(); }
+    requestAnimationFrame(frame); };
+  requestAnimationFrame(frame);
+})();
 </script>
 </body>
 </html>
