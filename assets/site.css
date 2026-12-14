@@ -129,3 +129,7 @@ footer .fine { max-width: 70ch; font-size: .85rem; }
 .lightbox::backdrop { background: rgba(8,2,6,.86); backdrop-filter: blur(4px); }
 .lightbox img { display: block; max-width: 100%; max-height: 94vh; border-radius: 4px; box-shadow: 0 0 0 1px var(--line), 0 30px 60px rgba(0,0,0,.8); }
 .lb-x { position: absolute; top: 8px; right: 8px; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid var(--brass); background: rgba(18,7,16,.85); color: var(--parchment); font-size: 1.4rem; cursor: pointer; }
+
+/* the update's picture, full width above its features */
+.shot.wide { display: block; width: 100%; margin: 1.2rem 0 1.6rem; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.shot.wide img { width: 100%; height: auto; border-radius: .5rem; box-shadow: 0 1rem 2.5rem rgba(0,0,0,.5), 0 0 0 1px rgba(227,194,122,.45); }
